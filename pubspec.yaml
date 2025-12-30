@@ -1,0 +1,23 @@
+name: todo_list
+description: A simple To-Do List app with Flutter
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.0
+  sqflite: ^2.2.8
+  path_provider: ^2.0.15
+  dio: ^5.9.0  # <-- ici
+  uuid: ^4.0.0
+  shared_preferences: ^2.2.0  # Pour la base de données locale
+  http: ^1.1.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
